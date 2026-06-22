@@ -1,0 +1,1 @@
+This is a multi-zone event parking system where vehicle types, access categories, sessions, tickets and payments must be modeled properly.
